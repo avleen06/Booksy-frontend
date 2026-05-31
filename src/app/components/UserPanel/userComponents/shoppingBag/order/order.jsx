@@ -78,27 +78,27 @@ export const Order = ({ isOpen, setIsOpen }) => {
 
                     {cartItems.length > 0 ? (
                         cartItems.map((item) => (
-                    <div className='bg-white p-3 mt-2 rounded d-flex' key={item._id}>
-                        <div className='col-md-4'>
-                            <img src={item.productDetail.card_pic} alt="" className='w-50 rounded'/>
-                        </div>
-                        <div className='col-md-8'>
-                            <div>
-                                <h6>{item.productDetail.productName}</h6>
-                            </div>
+                            <div className='bg-white p-3 mt-2 rounded d-flex' key={item._id}>
+                                <div className='col-md-4'>
+                                    <img src={item.productDetail.card_pic} alt="" className='w-50 rounded' />
+                                </div>
+                                <div className='col-md-8'>
+                                    <div>
+                                        <h6>{item.productDetail.productName}</h6>
+                                    </div>
 
-                            <div className='d-flex justify-content-between mt-3'>
-                                <div>Quantity : {item.quantity}</div>
-                                <div>Price : Rs. {item.productDetail.price}</div>
+                                    <div className='d-flex justify-content-between mt-3'>
+                                        <div>Quantity : {item.quantity}</div>
+                                        <div>Price : Rs. {item.productDetail.price}</div>
+                                    </div>
+                                </div>
                             </div>
-                        </div>
-                    </div>
-                    ))
+                        ))
                     ) : (
                         <div>No items in the cart</div>
                     )}
 
-                   
+
                     <div className='bg-white p-3 mt-2 rounded'>
                         <div className='col-md-12'>
                             <div className='d-flex justify-content-between'>
@@ -176,7 +176,7 @@ export const Order = ({ isOpen, setIsOpen }) => {
                         </div>
                     </div>
 
-                   
+
 
                 </div>
             </div>
@@ -184,3 +184,4 @@ export const Order = ({ isOpen, setIsOpen }) => {
         </Modal>
     );
 };
+
